@@ -1,0 +1,44 @@
+                                                *Messaging API*
+
+Overview:
+
+The Messaging API is a dedicated microservice designed to facilitate real-time, text-only communication between users and administrators. Its primary goal is to provide a fast, reliable, and streamlined way to handle queries, data correction requests, and administrative actions within the application.
+
+Purpose:
+
+This service eliminates the need for external communication channels such as email or third-party messaging platforms. Instead, it offers a built-in solution where users can directly submit their concerns or requests through the Edit Request form, allowing administrators to quickly identify and address issues related to application data.
+
+How It Works:
+
+•	Users submit messages or requests describing errors, inconsistencies, or required updates.
+
+•	Each request is created with an initial status of Pending.
+
+•	Administrators can review requests and update their status to:
+
+•	Read – when the request has been viewed.
+
+•	Resolved – when the requested changes have been completed.
+
+•	Status updates are reflected in real time on both the user and admin interfaces, ensuring transparency and clear communication.
+
+Key Characteristics:-
+
+One-way messaging system:
+Users can send requests, while administrators can only view requests and update their status. Administrators cannot send messages back to users.
+
+Real-time updates:
+Request status changes are instantly synchronized across both roles.
+
+Simple and focused design:
+Built specifically for issue reporting and resolution tracking, without unnecessary complexity.
+
+Benefits:
+
+•	Improves communication clarity between users and administrators
+
+•	Reduces dependency on external messaging tools
+
+•	Enhances transparency through real-time status tracking
+
+•	Provides a clean and efficient workflow for handling data-related requests
